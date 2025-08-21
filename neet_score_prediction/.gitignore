@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+.env
+
+artifacts/
+data/
+*.joblib
+
+.DS_Store
+.idea/
+.vscode/

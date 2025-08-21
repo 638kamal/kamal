@@ -1,0 +1,40 @@
+{
+  "paths": {
+    "data_csv": "data/neet.csv",
+    "artifacts_dir": "artifacts",
+    "pipeline_filename": "neet_score_model.json"
+  },
+  "schema": {
+    "target": "neet_score",
+    "features": [
+      "study_hours_per_day",
+      "months_of_preparation",
+      "physics_mock_avg",
+      "chemistry_mock_avg",
+      "biology_mock_avg",
+      "coaching_attendance_pct",
+      "previous_board_percentage",
+      "sleep_hours",
+      "stress_level",
+      "internet_hours",
+      "practice_questions_count",
+      "revision_sessions_per_week"
+    ]
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "scale_numeric": true,
+    "impute_strategy": "median"
+  },
+  "model": {
+    "type": "LinearRegressionGD",
+    "params": {
+      "learning_rate": 0.001,
+      "epochs": 800,
+      "l2": 0.0
+    }
+  }
+}
